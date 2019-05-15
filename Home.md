@@ -1,4 +1,4 @@
-Exigências Específicas:
+###Exigências Específicas:
 
 O sistema deve ser implementado contendo as funcionalidades referentes aos tópicos apresentados abaixo. Cada tópico será avaliado 
 separadamente. Para o aluno obter nota máxima em cada tópico, ele precisa utilizar todas as estruturas listadas nos respectivos 
@@ -19,9 +19,9 @@ Qualidade do código
   -[ ] Nomes de arquivos minúsculos e separados por hífen (dashed-case)
 
 Caixas de Diálogo
-  -[] prompt
-  -[] alert
-  -[]confirm
+  -[ ] prompt
+  -[ ] alert
+  -[ ]confirm
   
 Temporizadores
   -[] setInterval
